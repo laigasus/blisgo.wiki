@@ -1,5 +1,6 @@
 # 분리ㅅㄱ
-분리배출 도우미 사전
+분리배출 도우미 사전 <br>
+4차 리뉴얼 진행중 https://github.com/Great-Separation/blisgo
 
 ![180x180](https://github.com/laigasus/blisgo/assets/26517061/493508a0-6401-4990-b01e-0db4f125384b)
 
